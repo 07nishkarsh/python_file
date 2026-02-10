@@ -1,3 +1,9 @@
-# Q3. Write a Python program to: Count the number of vowels in a given string
-print(name.count('a') + name.count('e') + name.count('i') + name.count('o') + name.count('u'))
+s = "vishal.jha.ug25@iilm.edu"
+
+i = (
+    s.count('a')+
+s.count('e')+s.count('i')+s.count('o')+s.count('u')
+)
+
+print(i)
 print("name -> Nishkarsh URN -> 2581286")

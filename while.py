@@ -54,8 +54,12 @@
 
 
 
-
-
-
+ls =[1, 2, 3, 4, 5]
+n = len(ls)
+i = 0
+while(i<n):
+    print(ls[i])
+    i+=1
+    
 
 
